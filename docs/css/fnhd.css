@@ -27,6 +27,7 @@ body, div.bib_box, span.zeilen_angabe, span.seiten_dummy, span.seiten_angabe {
   background-color:white;
   color:black;
   font-family: "Fira Sans", sans-serif;
+  font-variant-numeric: oldstyle-nums;
 }
 
 body.breiter {
@@ -1112,5 +1113,5 @@ nav .submenu li {
 }
 
 .number_oriented {
-  font-variant-numeric: tabular-nums oldstyle-nums;
+  font-variant-numeric: tabular-nums;
 }
