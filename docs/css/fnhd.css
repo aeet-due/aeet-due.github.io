@@ -1112,5 +1112,5 @@ nav .submenu li {
 }
 
 .number_oriented {
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums oldstyle-nums;
 }
